@@ -1,7 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    domains: ["japaneast1-mediap.svc.ms"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "japaneast1-mediap.svc.ms",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
